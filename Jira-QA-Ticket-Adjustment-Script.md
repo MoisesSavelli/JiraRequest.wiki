@@ -27,7 +27,9 @@ Before running the script, ensure that you have the following:
 
 1. **getQaTickets(issues, maxProcess)**
    - Filters and returns QA tickets from the provided issues.
+   - Iterate through them looking for any test case relationship.
    - Limits the number of QA tickets to process based on the `maxProcess` parameter.
+      - If the parameter `maxProcess` is minor or equal to zero (0) it will not be limited, will find everything in the system.
 
 2. **getRelatedDevTicket(qaTicket)**
    - Identifies and returns development tickets of type 'Story' related to the given QA ticket.
