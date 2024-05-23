@@ -1,6 +1,6 @@
 ## Overview
 
-The [jiraAdjustQaTickets.js](https://github.com/MoisesSavelli/JiraRequest/blob/main/jiraAdjustQaTickets.js) script is designed to streamline the process of linking test cases to development tickets in Jira. It processes QA tickets, identifies related development tickets, and establishes the necessary relationships between test cases and development tickets, ensuring that all test cases are appropriately linked under the "is tested by" relationship.
+The [jiraAdjustQaTickets.js](https://github.com/MoisesSavelli/JiraRequest/blob/main/jiraAdjustQaTickets.js) script is designed to streamline the process of linking test cases to stories in Jira. It processes QA tickets, identifies related story ticket, and establishes the necessary relationships between test cases and story ticket, ensuring that all test cases are appropriately linked under the "is tested by" relationship.
 
 ## Prerequisites
 
@@ -46,7 +46,7 @@ Before running the script, ensure that you have the following:
    - Sets the link type to "is tested by".
 
 6. **processQaTickets(qaTickets)**
-   - Processes a list of QA tickets, linking test cases to development tickets.
+   - Processes a list of QA tickets, linking test cases to story ticket.
    - Maintains lists for manual review and created relations.
    - Links each test case to the appropriate development ticket if not already linked.
 
@@ -89,9 +89,9 @@ JIRA_API_TOKEN=your-api-token
 2. **Read Jira Data:** Load and parse the `jiraIssues.json` file.
 3. **Filter QA Tickets:** Retrieve QA tickets, limiting the number based on `MAX_PROCESS`.
 4. **Process QA Tickets:**
-    - For each QA ticket, identify related development tickets.
-    - For each development ticket, retrieve linked test cases.
-    - Check for existing links between test cases and development tickets.
+    - For each QA ticket, identify related story ticket.
+    - For each story ticket, retrieve linked test cases.
+    - Check for existing links between test cases and story ticket.
     - Create links where necessary.
 5. **Save Results:** Save manual review and relation lists to Excel files.
 6. **Execute Post-Processing:** Run jiraRequest.js for any additional processing.
