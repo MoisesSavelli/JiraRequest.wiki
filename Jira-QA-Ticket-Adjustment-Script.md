@@ -51,9 +51,11 @@ Before running the script, ensure that you have the following:
 
 7. **saveManualReviewList(manualReviewList)**
    - Saves the manual review list to an Excel file named `ManualReviewList.xlsx`.
+     (A manual review is, for example, when we have a QA Ticket that is related to more than one user story.)
 
 8. **saveRelationList(relationList)**
    - Saves the relation list to an Excel file named `RelationList.xlsx`.
+     (We save the relationship we made in this Excel file for future reference on what was changed.)
 
 9. **executeScript(scriptPath)**
    - Executes another JavaScript file (`jiraRequest.js`) using `child_process.exec`.
