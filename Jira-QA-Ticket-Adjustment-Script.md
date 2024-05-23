@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `jiraAdjustQaTickets.js` script is designed to streamline the process of linking test cases to development tickets in Jira. It processes QA tickets, identifies related development tickets, and establishes the necessary relationships between test cases and development tickets, ensuring that all test cases are appropriately linked under the "is tested by" relationship.
+The [jiraAdjustQaTickets.js](https://github.com/MoisesSavelli/JiraRequest/blob/main/jiraAdjustQaTickets.js) script is designed to streamline the process of linking test cases to development tickets in Jira. It processes QA tickets, identifies related development tickets, and establishes the necessary relationships between test cases and development tickets, ensuring that all test cases are appropriately linked under the "is tested by" relationship.
 
 ## Prerequisites
 
