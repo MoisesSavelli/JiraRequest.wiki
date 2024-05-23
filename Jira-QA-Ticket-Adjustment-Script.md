@@ -1,5 +1,3 @@
-# Jira QA Ticket Adjustment Script
-
 ## Overview
 
 The [jiraAdjustQaTickets.js](https://github.com/MoisesSavelli/JiraRequest/blob/main/jiraAdjustQaTickets.js) script is designed to streamline the process of linking test cases to development tickets in Jira. It processes QA tickets, identifies related development tickets, and establishes the necessary relationships between test cases and development tickets, ensuring that all test cases are appropriately linked under the "is tested by" relationship.
@@ -14,6 +12,7 @@ Before running the script, ensure that you have the following:
    - `JIRA_USERNAME`: Your Jira username.
    - `JIRA_API_TOKEN`: Your Jira API token.
 3. A JSON file named `jiraIssues.json` containing Jira issues data.
+(This `jiraIssues.json` can be obtained by running [jiraRequest.js](https://github.com/MoisesSavelli/JiraRequest/blob/main/jiraRequest.js) file)
 
 ## Script Details
 
