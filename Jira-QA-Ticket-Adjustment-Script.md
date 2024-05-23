@@ -59,7 +59,7 @@ Before running the script, ensure that you have the following:
      (We save the relationship we made in this Excel file for future reference on what was changed.)
 
 9. **executeScript(scriptPath)**
-   - Executes another JavaScript file (`jiraRequest.js`) using `child_process.exec`.
+   - Executes another JavaScript file (`jiraRequest.js`) using `child_process.exec`. It's to get the list of Issues in jira updated.
 
 10. **main()**
     - Main function that orchestrates the entire process.
